@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi empresa|Pizzalinas</title>
+    <style>
+        main{width: 100%;
+        
+    background-color: #90A74C;}
+    header{background-color: #770D15;padding:20px; text-align: center; 
+     color: white;}
+     nav{display: flex; gap: 16px; flex-wrap: wrap; margin-top: 12px;}
+     nav a {
+        text-decoration: none; color: rgb(9, 9, 9); background-color: #e4b455;
+        padding: 8px 14px; border-radius: 6px;}
+        nav a:hover{ background-color: #9e2b1b; transform: translateY(-2px);}
+        .galeria-pizzas {display:flex;flex-wrap: wrap; gap:16px; margin-top: 12px;}
+        .galeria-pizzas img {border-radius: 8px; max-width: 100%; height: auto;}
+        .galeria-pizzas {display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 12px;}
+            .pizza {display: flex; flex-direction: column; align-items: center;}
+                .pizza img  {
+                    border-radius: 8px; max-width: 100%; height: auto;}
+            
+  
+    footer{background-color: rgb(168, 134, 92); width: 500px;}
+body{margin: 0%; font-family: 'Times New Roman', Times, serif; text-align: center;}
+    </style> 
+</head>
+<body>
+    <header id="Inicio">
+        <h1>Pizzalinas</h1>
+        <p>Las mejores pizzas en la región</p>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#menu">Menú</a>
+            <a href="#pedido">¡Pide tu pizza ya!</a>
+            <a target="_blank" href="https://www.google.com/maps/search/pizzalinas/@22.6296122,-101.7133702,17z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D">Ubicanos</a>
+    
+        </nav>
+         </header>
+          <p>Pizzalinas es una pizzería ubicada en el municipio de Salinas de hidalgo, San Luis Potosí.
+                Desde 2019 nos dedicamos a ofrecer las mejores pizzas hechas
+                con la mejor calidad y amor en cada pedido. </p>
+        <main id="productos">
+            
+            <section aria-labelledby="Titulo-productos">
+                <h2 id="Titulo-productos">Nuestras pizzas</h2>
+                <div class="galeria-pizzas">
+            <div>
+                <img src="style.css/pizza peperpni.jpg" width="215px" alt="pizza de peperoni">
+                <h3>Pizza de peperoni</h3>
+                <p>$170</p>
+                </div>
+                <div>
+           <img src="style.css/pizza-rebanadas.jpg" width="200px" alt="pizza rebanadas">
+           <h3>Pizza de carnes frías</h3>
+           <p>$170</p>
+           </div>
+           <div>
+           <img src="style.css/crazy-bread.jpg" width="182.3" alt="panes">
+           <h3>Pan de ajo</h3>
+           <p>$45</p>
+           </div>
+            </section>
+          
+            </main>
+            <footer>
+                <form>
+
+                    <label for="dirección">Dirección</label>
+                    <input type="text" id="dirección" placeholder="calle/número/referencia"> 
+                    <br>
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="pedido">
+                    <br>
+                    <label for="tipo de pizza">Tipo de pizza</label>
+                    <input type="text" id="Titulo-productos">
+
+                </form>
+                &copyPizzalinas de Arath 
+
+            </footer>
+   
+    <main>
+   
+    </main>
+    
+</body>
+</html>
